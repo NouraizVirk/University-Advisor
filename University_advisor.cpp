@@ -7,9 +7,8 @@ using namespace std;
 #define MAX_COURSES 40
 #define MAX_REGISTERED 10
 
-// =========================
+
 // COURSE DATA
-// =========================
 
 char courseCodes[MAX_COURSES][20];
 char courseTitles[MAX_COURSES][100];
@@ -21,13 +20,12 @@ char prereq1[MAX_COURSES][20];
 char prereq2[MAX_COURSES][20];
 char prereq3[MAX_COURSES][20];
 char prereq4[MAX_COURSES][20];
-float semesterGPA[8]; // stores CGPA per semester
+float semesterGPA[8]; 
 
 int totalCourses = 0;
 
-// =========================
+
 // STUDENT DATA
-// =========================
 
 char studentName[50];
 
@@ -49,7 +47,7 @@ int maximumCredits = 18;
 
 // =========================
 // FUNCTION PROTOTYPES
-// =========================
+ 
 
 void initializeCourses();
 
@@ -91,9 +89,9 @@ int isRegistered(char code[]);
 
 int checkPrerequisites(int index);
 
-// =========================
+ 
 // MAIN FUNCTION
-// =========================
+ 
 
 int main()
 {
@@ -170,9 +168,9 @@ int main()
     return 0;
 }
 
-// =========================
+ 
 // INITIALIZE COURSES
-// =========================
+ 
 
 void initializeCourses()
 {
@@ -319,9 +317,9 @@ void initializeCourses()
     totalCourses = 20;
 }
 
-// =========================
+ 
 // INPUT PROFILE
-// =========================
+ 
 
 void inputStudentProfile()
 {
@@ -374,9 +372,9 @@ for (int i = 1; i <= currentSemester - 1; i++)
     cout << "\nProfile Loaded Successfully.\n";
 }
 
-// =========================
+ 
 // AUTO COMPLETE PREVIOUS
-// =========================
+ 
 
 void autoCompletePreviousSemesters()
 {
@@ -429,9 +427,9 @@ void autoCompletePreviousSemesters()
     clearInputBuffer();
 }
 
-// =========================
+ 
 // MENU
-// =========================
+ 
 
 void displayMenu()
 {
@@ -453,9 +451,9 @@ void displayMenu()
     cout << "========================================\n";
 }
 
-// =========================
+ 
 // DISPLAY COURSES
-// =========================
+ 
 
 void displayAllCourses()
 {
@@ -479,9 +477,9 @@ void displayAllCourses()
     }
 }
 
-// =========================
+ 
 // ELIGIBLE COURSES
-// =========================
+ 
 
 void showEligibleCourses()
 {
@@ -509,9 +507,9 @@ void showEligibleCourses()
     }
 }
 
-// =========================
+ 
 // CHECK COMPLETED
-// =========================
+ 
 
 int isCompleted(char code[])
 {
@@ -526,9 +524,9 @@ int isCompleted(char code[])
     return 0;
 }
 
-// =========================
+ 
 // CHECK REGISTERED
-// =========================
+ 
 
 int isRegistered(char code[])
 {
@@ -543,9 +541,9 @@ int isRegistered(char code[])
     return 0;
 }
 
-// =========================
+ 
 // GET INDEX
-// =========================
+ 
 
 int getCourseIndex(char code[])
 {
@@ -560,9 +558,9 @@ int getCourseIndex(char code[])
     return -1;
 }
 
-// =========================
+ 
 // CHECK PREREQUISITES
-// =========================
+ 
 
 int checkPrerequisites(int index)
 {
@@ -603,9 +601,9 @@ int checkPrerequisites(int index)
     return 1;
 }
 
-// =========================
+ 
 // CALCULATE LIMITS
-// =========================
+ 
 
 void calculateLimits()
 {
@@ -626,17 +624,17 @@ void calculateLimits()
     }
 }
 
-// =========================
+ 
 // POINTER FUNCTION
-// =========================
+ 
 
 void updateCredits(int *creditPointer, int value)
 {
     *creditPointer += value;
 }
-// =========================
+ 
 // SHOW COURSES
-// =========================
+ 
 void showAvailableCoursesForRegistration()
 {
     cout << "\n=========== AVAILABLE COURSES ===========\n";
@@ -677,9 +675,9 @@ void showAvailableCoursesForRegistration()
     }
 }
 
-// =========================
+ 
 // REGISTER COURSE
-// =========================
+ 
 
 void registerCourse()
 {
@@ -743,9 +741,9 @@ void registerCourse()
 
     cout << "\n";
 }
-// =========================
+ 
 // DROP COURSE
-// =========================
+ 
 
 void dropCourse()
 {
@@ -789,9 +787,9 @@ void dropCourse()
     cout << "Course Dropped Successfully.\n";
 }
 
-// =========================
+ 
 // REGISTERED COURSES
-// =========================
+ 
 
 void displayRegisteredCourses()
 {
@@ -825,9 +823,9 @@ void displayRegisteredCourses()
          << endl;
 }
 
-// =========================
+ 
 // DEGREE PROGRESS
-// =========================
+ 
 
 void displayProgress()
 {
@@ -835,9 +833,9 @@ void displayProgress()
 
     
 
-    // =========================
+     
     // GPA TREND ANALYSIS
-    // =========================
+     
 
     cout << "\n=========== GPA TREND ===========\n";
 
@@ -871,9 +869,9 @@ void displayProgress()
     }
 }
 
-// =========================
+ 
 // ACADEMIC STANDING
-// =========================
+ 
 
 void determineStanding()
 {
@@ -897,9 +895,9 @@ void determineStanding()
     }
 }
 
-// =========================
+ 
 // FINAL REPORT
-// =========================
+ 
 
 void displayFinalAdvice()
 {
@@ -968,9 +966,9 @@ cout << "Average Semester GPA: " << avgGPA << endl;
     cout << "========================================\n";
 }
 
-// =========================
+ 
 // CLEAR BUFFER
-// =========================
+ 
 
 void clearInputBuffer()
 {
